@@ -1,0 +1,8 @@
+{
+  "name": "osint-visuals",
+  "description": "Skills that turn evidence into graphics for open-source investigations: animated ship and flight tracks that flag signal gaps, shadow diagrams that test a claimed time, 3D scene dioramas, locator maps, satellite before/after sliders, scroll stories and relationship networks.",
+  "version": "0.1.0",
+  "author": { "name": "OSINT JOURNO" },
+  "license": "MIT",
+  "keywords": ["osint", "journalism", "dataviz", "maps", "verification"]
+}
